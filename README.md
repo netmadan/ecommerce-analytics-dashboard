@@ -108,19 +108,42 @@ data_analysis/
    - **Trend indicators**: Green/red arrows showing performance changes
    - **Formatted values**: Currency displayed as $300K, $2M for readability
 
-### Notebook Analysis
+### Refactored Notebook Analysis
+
+The `EDA_Refactored.ipynb` notebook provides a comprehensive, well-structured analysis with the following improvements over the original:
+
+#### Key Improvements
+- **Professional Structure**: Clear table of contents and logical flow
+- **Configurable Framework**: Easy parameter adjustment without code changes
+- **Enhanced Visualizations**: Business-oriented charts with proper formatting
+- **Automated Insights**: Data-driven recommendations and summaries
+- **Modular Code**: Reusable functions from custom modules
+
+#### Usage Steps
 
 1. **Open the refactored notebook**: `EDA_Refactored.ipynb`
 
-2. **Configure analysis parameters** in the first code cell:
+2. **Configure analysis parameters** in the second code cell:
    ```python
-   ANALYSIS_YEAR = 2023        # Year to analyze
-   COMPARISON_YEAR = 2022      # Comparison year (optional)
-   ANALYSIS_MONTH = None       # Specific month or None for full year
+   ANALYSIS_YEAR = 2023        # Primary analysis year
+   COMPARISON_YEAR = 2022      # Comparison year for growth calculations
+   ANALYSIS_MONTH = None       # Set to specific month (1-12) or None for full year
    DATA_PATH = 'ecommerce_data/'
    ```
 
 3. **Run all cells** to generate the complete analysis
+
+#### Notebook Structure
+1. **Introduction & Business Objectives** - Context and key questions
+2. **Data Loading & Configuration** - Environment setup and parameters
+3. **Data Preparation & Transformation** - Data quality and processing
+4. **Business Metrics Analysis** - Comprehensive performance analysis
+   - Revenue Analysis (growth, trends, AOV)
+   - Product Performance (categories, market share)
+   - Geographic Analysis (state-level insights)
+   - Customer Experience (satisfaction, delivery performance)
+5. **Key Findings & Summary** - Executive summary and insights
+6. **Data Dictionary** - Business terms and technical documentation
 
 ### Advanced Configuration
 

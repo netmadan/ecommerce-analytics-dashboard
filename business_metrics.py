@@ -429,6 +429,8 @@ def format_currency(value: float) -> str:
 
 def format_percentage(value: float, decimals: int = 1) -> str:
     """Format a numeric value as percentage."""
+    if pd.isna(value):
+        return "N/A"
     return f"{value:.{decimals}f}%"
 
 
